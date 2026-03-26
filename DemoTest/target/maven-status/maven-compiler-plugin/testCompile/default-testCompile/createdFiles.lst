@@ -1,0 +1,6 @@
+com\Utilities\DPExcel.class
+com\tests\DashboardTests.class
+com\tests\BaseTest.class
+com\pages\DashboardPage.class
+com\pages\LoginPage.class
+com\tests\LoginTests.class
